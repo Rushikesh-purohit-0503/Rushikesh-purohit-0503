@@ -1,5 +1,5 @@
 <!-- ===== HEADER WAVE BANNER ===== -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:6366f1,100:00ADB5&height=200&section=header&text=Rushikesh%20Purohit&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=DevOps%20%26%20AI%20Engineer&descSize=20&descAlignY=60" alt="header"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:6366f1,100:00ADB5&height=200&section=header&text=Rushikesh%20Purohit&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=DevOps%20and%20AI%20Engineer&descSize=20&descAlignY=60" alt="header"/>
 
 <!-- ===== ANIMATED TYPING SUBTITLE ===== -->
 <p align="center">
