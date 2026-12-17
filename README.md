@@ -21,8 +21,6 @@
 <!-- ===== ABOUT ME ===== -->
 ## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> About Me
 
-
-
 ```typescript
 const rushikesh = {
   role: "DevOps & AI Engineer (Full Stack background)",
@@ -35,48 +33,42 @@ const rushikesh = {
 };
 ```
 
-- 🔭 &nbsp;Deployed an AI chatbot platform on **Kubernetes with Helm**, and built a multi-region **disaster recovery environment on AWS EKS**
-- ⚙️ &nbsp;Upgraded production **GitLab**, automated backups and SSL expiry alerts with **Ansible, cron and Python**
-- 🧾 &nbsp;Built GST-compliance features, REST APIs and an **OCR pipeline (Gemini, OpenAI)** in Node.js and MongoDB at Vyapar TaxOne
-- 📸 &nbsp;Built **[PhotoFind](https://photofind.online)**, a face-matching photo delivery app (Next.js, FastAPI, InsightFace)
-- 🌱 &nbsp;Currently learning **LLM application engineering: RAG, tool calling, agents**
-- 💼 &nbsp;**Open to work** &nbsp;→&nbsp; DevOps, Cloud and AI Engineer roles
-- 📫 &nbsp;Reach me at &nbsp;→&nbsp; **rushikeshpurohit3@gmail.com**
+- 🔭  Deployed an AI chatbot platform on Kubernetes with Helm, and built a multi-region disaster recovery environment on AWS EKS
+- ⚙️  Upgraded production GitLab, automated backups and SSL expiry alerts with Ansible, cron and Python
+- 🧾  Built GST-compliance features, REST APIs and an OCR pipeline (Gemini, OpenAI) in Node.js and MongoDB at Vyapar TaxOne
+- 📸  Built PhotoFind, a face-matching photo delivery app (Next.js, FastAPI, InsightFace)
+- 🌱  Currently learning LLM application engineering: RAG, tool calling, agents
+- 💼  Open to work  →  DevOps, Cloud and AI Engineer roles
+- 📫  Reach me at  →  rushikeshpurohit3@gmail.com
 
 <br/>
 
 <!-- ===== TECH STACK ===== -->
-## 🛠️ Tech Stack
+🛠️ Tech Stack
 
 <div align="center">
 
-#### Frontend
+Frontend
+
 <img src="https://skillicons.dev/icons?i=react,javascript,typescript,html,css,tailwind&theme=dark" />
 
-#### Backend
+Backend
+
 <img src="https://skillicons.dev/icons?i=python,nodejs,go,express,fastapi&theme=dark" />
 
-#### Database & Cache
+Database & Cache
+
 <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis&theme=dark" />
 
-#### DevOps & Cloud
+DevOps & Cloud
+
 <img src="https://skillicons.dev/icons?i=kubernetes,aws,docker,ansible,nginx,gitlab,linux,bash&theme=dark" />
 
 </div>
 
 <br/>
 
-<!-- ===== GITHUB STATS =====
-  IF THESE CARDS BREAK: the public github-readme-stats.vercel.app instance
-  is rate-limited. The cache_seconds param below helps GitHub hold a good
-  copy once it loads. PERMANENT FIX = self-host your own instance:
-    1. Open the github-readme-stats repo, click "Deploy to Vercel",
-       add a GitHub PAT (classic, no scopes) as env var PAT_1.
-    2. You get a URL like  https://YOUR-NAME-stats.vercel.app
-    3. Find/replace every  github-readme-stats.vercel.app
-       with  YOUR-NAME-stats.vercel.app  in the two URLs below.
--->
-## 📊 GitHub Analytics
+📊 GitHub Analytics
 
 <p align="center">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Rushikesh-purohit-0503&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=1a1b27&cache_seconds=86400" alt="GitHub Stats" />
@@ -89,9 +81,8 @@ const rushikesh = {
 
 <br/>
 
-
 <!-- ===== CONTRIBUTION SNAKE ===== -->
-## 🐍 Contribution Graph
+🐍 Contribution Graph
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Rushikesh-purohit-0503/Rushikesh-purohit-0503/output/github-contribution-grid-snake-dark.svg" alt="snake animation" />
