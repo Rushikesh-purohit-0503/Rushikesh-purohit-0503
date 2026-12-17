@@ -1,10 +1,10 @@
 <!-- ===== HEADER WAVE BANNER ===== -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:6366f1,100:00ADB5&height=200&section=header&text=Rushikesh%20Purohit&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer&descSize=20&descAlignY=60" alt="header"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:6366f1,100:00ADB5&height=200&section=header&text=Rushikesh%20Purohit&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=DevOps%20%26%20AI%20Engineer&descSize=20&descAlignY=60" alt="header"/>
 
 <!-- ===== ANIMATED TYPING SUBTITLE ===== -->
 <p align="center">
   <a href="https://www.rushikeshpurohit.in/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Building+scalable+backend+systems;Crafting+responsive+frontends;Exploring+Go%2C+gRPC+%26+system+design;Visit+my+portfolio+%E2%86%92+rushikeshpurohit.in" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Kubernetes+%26+AWS+EKS+on+production;Disaster+recovery+%26+automation;Full+stack+%2B+LLM+applications;Visit+my+portfolio+%E2%86%92+rushikeshpurohit.in" alt="Typing SVG" />
   </a>
 </p>
 
@@ -25,19 +25,22 @@
 
 ```typescript
 const rushikesh = {
-  role: "Full Stack Developer",
-  code: ["TypeScript", "JavaScript", "Go"],
-  focus: ["Scalable backends", "Responsive frontends"],
-  learning: ["Go", "GraphQL", "gRPC", "System Design", "Concurrency"],
-  deployment: "Docker-based",
+  role: "DevOps & AI Engineer (Full Stack background)",
+  experience: "~2 years",
+  devops: ["Kubernetes", "Helm", "AWS EKS", "Ansible", "GitLab", "Nginx"],
+  code: ["Python", "TypeScript", "JavaScript", "Go"],
+  ai: ["Gemini", "OpenAI", "RAG (learning)", "FastAPI"],
+  status: "Open to work - DevOps / Cloud / AI Engineer roles",
   portfolio: "https://www.rushikeshpurohit.in/",
-  funFact: "I turn caffeine into clean APIs ☕→🔌",
 };
 ```
 
-- 🔭 &nbsp;I enjoy building **scalable backend systems** and **responsive frontends**
-- 🌱 &nbsp;Currently exploring **Go, GraphQL, gRPC, Docker deployments, system design & concurrency**
-- 🌐 &nbsp;Portfolio &nbsp;→&nbsp; **[rushikeshpurohit.in](https://www.rushikeshpurohit.in/)**
+- 🔭 &nbsp;Deployed an AI chatbot platform on **Kubernetes with Helm**, and built a multi-region **disaster recovery environment on AWS EKS**
+- ⚙️ &nbsp;Upgraded production **GitLab**, automated backups and SSL expiry alerts with **Ansible, cron and Python**
+- 🧾 &nbsp;Built GST-compliance features, REST APIs and an **OCR pipeline (Gemini, OpenAI)** in Node.js and MongoDB at Vyapar TaxOne
+- 📸 &nbsp;Built **[PhotoFind](https://photofind.online)**, a face-matching photo delivery app (Next.js, FastAPI, InsightFace)
+- 🌱 &nbsp;Currently learning **LLM application engineering: RAG, tool calling, agents**
+- 💼 &nbsp;**Open to work** &nbsp;→&nbsp; DevOps, Cloud and AI Engineer roles
 - 📫 &nbsp;Reach me at &nbsp;→&nbsp; **rushikeshpurohit3@gmail.com**
 
 <br/>
@@ -51,13 +54,13 @@ const rushikesh = {
 <img src="https://skillicons.dev/icons?i=react,javascript,typescript,html,css,tailwind&theme=dark" />
 
 #### Backend
-<img src="https://skillicons.dev/icons?i=nodejs,go,express,graphql,fastapi&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,nodejs,go,express,fastapi&theme=dark" />
 
 #### Database & Cache
 <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis&theme=dark" />
 
-#### DevOps & Tools
-<img src="https://skillicons.dev/icons?i=docker,git,github,gitlab,linux,bash&theme=dark" />
+#### DevOps & Cloud
+<img src="https://skillicons.dev/icons?i=kubernetes,aws,docker,ansible,nginx,gitlab,linux,bash&theme=dark" />
 
 </div>
 
